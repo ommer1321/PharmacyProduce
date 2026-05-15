@@ -271,6 +271,279 @@
           }
         }
       }
+    },
+    {
+      "trade_name": "Arveles 25 mg Film Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Menarini",
+      "barcode": "8699510001001",
+      "license_number": "RUH-2013-1201",
+      "prescription_type": "red",
+      "ingredients": ["Deksketoprofen"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Ağrı ve inflamasyon tedavisinde.", "dosage": "25 mg günde 3 kez.", "contraindications": "Peptik ülser, aspirin astımı.", "warnings": "Mide kanaması riski.", "adverse_effects": "Mide rahatsızlığı, baş dönmesi.", "license_holder": "Menarini İlaç San. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Treatment of pain and inflammation.", "dosage": "25 mg three times daily.", "contraindications": "Peptic ulcer, aspirin asthma.", "warnings": "Risk of GI bleeding.", "adverse_effects": "Gastric discomfort, dizziness.", "license_holder": "Menarini" }}
+      }
+    },
+    {
+      "trade_name": "Voltaren 50 mg Draje",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Novartis",
+      "barcode": "8699510001002",
+      "license_number": "RUH-2004-0332",
+      "prescription_type": "red",
+      "ingredients": ["Diklofenak sodyum"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "İnflamatuvar ve romatizmal hastalıklar, ağrı.", "dosage": "50 mg 2-3 kez/gün.", "contraindications": "Aktif ülser, son trimester gebelik.", "warnings": "Kardiyovasküler risk.", "adverse_effects": "GIS yan etkileri.", "license_holder": "Novartis İlaçları A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Inflammatory and rheumatic conditions, pain.", "dosage": "50 mg 2-3 times daily.", "contraindications": "Active ulcer, third trimester pregnancy.", "warnings": "Cardiovascular risk.", "adverse_effects": "GI adverse effects.", "license_holder": "Novartis" }}
+      }
+    },
+    {
+      "trade_name": "Majezik 25 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Sanofi",
+      "barcode": "8699510001003",
+      "license_number": "RUH-2012-0788",
+      "prescription_type": "red",
+      "ingredients": ["Deksketoprofen trometamol"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Akut ağrı tedavisi.", "dosage": "25 mg gerektiğinde 8 saatte bir.", "contraindications": "Ağır kalp yetmezliği.", "warnings": "Yaşlılarda dikkat.", "adverse_effects": "Bulantı, halsizlik.", "license_holder": "Sanofi İlaç San. ve Tic. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Acute pain treatment.", "dosage": "25 mg every 8 hours as needed.", "contraindications": "Severe heart failure.", "warnings": "Caution in elderly.", "adverse_effects": "Nausea, fatigue.", "license_holder": "Sanofi" }}
+      }
+    },
+    {
+      "trade_name": "Minoset 8 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Abdi İbrahim",
+      "barcode": "8699510001004",
+      "license_number": "RUH-2014-0567",
+      "prescription_type": "red",
+      "ingredients": ["Betaistin dihidroklorür"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Meniere hastalığı, vertigo.", "dosage": "8-16 mg günde 3 kez.", "contraindications": "Feokromositoma.", "warnings": "Astım öyküsünde dikkat.", "adverse_effects": "Baş ağrısı, mide bulantısı.", "license_holder": "Abdi İbrahim İlaç San. ve Tic. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Meniere's disease, vertigo.", "dosage": "8-16 mg three times daily.", "contraindications": "Pheochromocytoma.", "warnings": "Caution in asthma history.", "adverse_effects": "Headache, nausea.", "license_holder": "Abdi İbrahim" }}
+      }
+    },
+    {
+      "trade_name": "Coraspin 100 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Bilim İlaç",
+      "barcode": "8699510001005",
+      "license_number": "RUH-2006-0145",
+      "prescription_type": "otc",
+      "ingredients": ["Asetilsalisilik asit"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Kardiyovasküler koruma, ağrı.", "dosage": "100 mg günde 1 kez.", "contraindications": "Kanama diatezi.", "warnings": "Cerrahi öncesi bırakılmalı.", "adverse_effects": "Epigastrik rahatsızlık.", "license_holder": "Bilim İlaç San. ve Tic. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Cardiovascular protection, pain.", "dosage": "100 mg once daily.", "contraindications": "Bleeding disorders.", "warnings": "Discontinue before surgery.", "adverse_effects": "Epigastric discomfort.", "license_holder": "Bilim İlaç" }}
+      }
+    },
+    {
+      "trade_name": "Zyrtec 10 mg Film Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Johnson & Johnson",
+      "barcode": "8699510001006",
+      "license_number": "RUH-2010-0923",
+      "prescription_type": "otc",
+      "ingredients": ["Setirizin dihidroklorür"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Alerjik rinit, ürtiker.", "dosage": "10 mg günde 1 kez.", "contraindications": "Ağır böbrek yetmezliği.", "warnings": "Araç kullanımında dikkat.", "adverse_effects": "Uyku hali, ağız kuruluğu.", "license_holder": "Johnson & Johnson" }},
+        "en": { "status": "published", "sections": { "indications": "Allergic rhinitis, urticaria.", "dosage": "10 mg once daily.", "contraindications": "Severe renal impairment.", "warnings": "Caution when driving.", "adverse_effects": "Drowsiness, dry mouth.", "license_holder": "Johnson & Johnson" }}
+      }
+    },
+    {
+      "trade_name": "Cipro 500 mg Film Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Bayer",
+      "barcode": "8699510001007",
+      "license_number": "RUH-2007-0445",
+      "prescription_type": "red",
+      "ingredients": ["Siprofloksasin"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Geniş spektrumlu bakteriyel enfeksiyonlar.", "dosage": "500 mg 12 saatte bir.", "contraindications": "Kinolon hipersensitivitesi.", "warnings": "Tendon yırtılması riski.", "adverse_effects": "Bulantı, baş ağrısı.", "license_holder": "Bayer Türk Kimya San. Ltd. Şti." }},
+        "en": { "status": "published", "sections": { "indications": "Broad-spectrum bacterial infections.", "dosage": "500 mg every 12 hours.", "contraindications": "Quinolone hypersensitivity.", "warnings": "Tendon rupture risk.", "adverse_effects": "Nausea, headache.", "license_holder": "Bayer Turkey" }}
+      }
+    },
+    {
+      "trade_name": "Flagyl 500 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Sanofi",
+      "barcode": "8699510001008",
+      "license_number": "RUH-2003-0211",
+      "prescription_type": "red",
+      "ingredients": ["Metronidazol"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Anaerob enfeksiyonlar, parazit tedavisi.", "dosage": "500 mg 8 saatte bir.", "contraindications": "İlk trimester gebelik.", "warnings": "Alkol ile disülfiram reaksiyonu.", "adverse_effects": "Metalik tat, bulantı.", "license_holder": "Sanofi İlaç San. ve Tic. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Anaerobic infections, parasite treatment.", "dosage": "500 mg every 8 hours.", "contraindications": "First trimester pregnancy.", "warnings": "Disulfiram reaction with alcohol.", "adverse_effects": "Metallic taste, nausea.", "license_holder": "Sanofi" }}
+      }
+    },
+    {
+      "trade_name": "Lipitor 20 mg Film Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Pfizer",
+      "barcode": "8699510001009",
+      "license_number": "RUH-2008-0678",
+      "prescription_type": "red",
+      "ingredients": ["Atorvastatin kalsiyum"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Hiperkolesterolemi, kardiyovasküler risk.", "dosage": "10-80 mg günde 1 kez akşam.", "contraindications": "Aktif karaciğer hastalığı.", "warnings": "Kas ağrısı takibi.", "adverse_effects": "Miyalji, karaciğer enzim yükselmesi.", "license_holder": "Pfizer İlaçları Ltd. Şti." }},
+        "en": { "status": "published", "sections": { "indications": "Hypercholesterolemia, cardiovascular risk.", "dosage": "10-80 mg once daily in evening.", "contraindications": "Active liver disease.", "warnings": "Monitor muscle pain.", "adverse_effects": "Myalgia, elevated liver enzymes.", "license_holder": "Pfizer" }}
+      }
+    },
+    {
+      "trade_name": "Glucophage 850 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Merck",
+      "barcode": "8699510001010",
+      "license_number": "RUH-2002-0156",
+      "prescription_type": "red",
+      "ingredients": ["Metformin hidroklorür"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Tip 2 diyabet tedavisi.", "dosage": "Başlangıç 850 mg günde 1-2 kez.", "contraindications": "Böbrek yetmezliği, metabolik asidoz.", "warnings": "Kontrast öncesi kesilmeli.", "adverse_effects": "GIS rahatsızlığı, laktik asidoz riski.", "license_holder": "Merck Sharp & Dohme" }},
+        "en": { "status": "published", "sections": { "indications": "Type 2 diabetes treatment.", "dosage": "Starting 850 mg 1-2 times daily.", "contraindications": "Renal failure, metabolic acidosis.", "warnings": "Stop before contrast imaging.", "adverse_effects": "GI upset, lactic acidosis risk.", "license_holder": "Merck" }}
+      }
+    },
+    {
+      "trade_name": "Norvasc 5 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Pfizer",
+      "barcode": "8699510001011",
+      "license_number": "RUH-2001-0089",
+      "prescription_type": "red",
+      "ingredients": ["Amlodipin besilat"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Hipertansiyon, angina pektoris.", "dosage": "5-10 mg günde 1 kez.", "contraindications": "Şok, ağır aort stenozu.", "warnings": "Ani kesilmemeli.", "adverse_effects": "Ödem, baş ağrısı.", "license_holder": "Pfizer İlaçları Ltd. Şti." }},
+        "en": { "status": "published", "sections": { "indications": "Hypertension, angina pectoris.", "dosage": "5-10 mg once daily.", "contraindications": "Shock, severe aortic stenosis.", "warnings": "Do not stop abruptly.", "adverse_effects": "Edema, headache.", "license_holder": "Pfizer" }}
+      }
+    },
+    {
+      "trade_name": "Coversyl 5 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Servier",
+      "barcode": "8699510001012",
+      "license_number": "RUH-2009-0556",
+      "prescription_type": "red",
+      "ingredients": ["Perindopril erbumin"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Hipertansiyon, kalp yetmezliği.", "dosage": "4-8 mg günde 1 kez.", "contraindications": "Gebelik, anjiyoödem öyküsü.", "warnings": "Potasyum takibi.", "adverse_effects": "Öksürük, hipotansiyon.", "license_holder": "Servier İlaç ve Ar-Ge" }},
+        "en": { "status": "published", "sections": { "indications": "Hypertension, heart failure.", "dosage": "4-8 mg once daily.", "contraindications": "Pregnancy, angioedema history.", "warnings": "Monitor potassium.", "adverse_effects": "Cough, hypotension.", "license_holder": "Servier" }}
+      }
+    },
+    {
+      "trade_name": "Lasix 40 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Sanofi",
+      "barcode": "8699510001013",
+      "license_number": "RUH-1999-0034",
+      "prescription_type": "red",
+      "ingredients": ["Furosemid"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Ödem, kalp yetmezliği, hipertansiyon.", "dosage": "20-80 mg günde 1-2 kez.", "contraindications": "Anüri, hipovolemi.", "warnings": "Elektrolit takibi.", "adverse_effects": "Hipokalemi, dehidrasyon.", "license_holder": "Sanofi İlaç San. ve Tic. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Edema, heart failure, hypertension.", "dosage": "20-80 mg 1-2 times daily.", "contraindications": "Anuria, hypovolemia.", "warnings": "Monitor electrolytes.", "adverse_effects": "Hypokalemia, dehydration.", "license_holder": "Sanofi" }}
+      }
+    },
+    {
+      "trade_name": "Prednol 16 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Mustafa Nevzat",
+      "barcode": "8699510001014",
+      "license_number": "RUH-2011-0345",
+      "prescription_type": "red",
+      "ingredients": ["Metilprednizolon"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "İnflamatuvar ve alerjik durumlar.", "dosage": "Doktor önerisine göre.", "contraindications": "Sistemik fungal enfeksiyon.", "warnings": "Uzun sürede osteoporoz riski.", "adverse_effects": "İştah artışı, insomni.", "license_holder": "Mustafa Nevzat İlaç San. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Inflammatory and allergic conditions.", "dosage": "As directed by physician.", "contraindications": "Systemic fungal infection.", "warnings": "Osteoporosis risk with long use.", "adverse_effects": "Increased appetite, insomnia.", "license_holder": "Mustafa Nevzat" }}
+      }
+    },
+    {
+      "trade_name": "Prospan Şurup",
+      "pharmaceutical_form": "syrup",
+      "manufacturer": "Engelhard",
+      "barcode": "8699510001015",
+      "license_number": "RUH-2015-0890",
+      "prescription_type": "otc",
+      "ingredients": ["Kuru yapraklı akçaağaç özü"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Bronşit, öksürük giderici.", "dosage": "Yetişkin: 5-7.5 ml 3 kez/gün.", "contraindications": "Fruktoz intoleransı.", "warnings": "Şeker içerir.", "adverse_effects": "Hafif GIS rahatsızlığı.", "license_holder": "Engelhard Arzneimittel" }},
+        "en": { "status": "published", "sections": { "indications": "Bronchitis, cough relief.", "dosage": "Adults: 5-7.5 ml three times daily.", "contraindications": "Fructose intolerance.", "warnings": "Contains sugar.", "adverse_effects": "Mild GI discomfort.", "license_holder": "Engelhard" }}
+      }
+    },
+    {
+      "trade_name": "Tylolhot Sıcak İçecek",
+      "pharmaceutical_form": "other",
+      "manufacturer": "Johnson & Johnson",
+      "barcode": "8699510001016",
+      "license_number": "RUH-2016-0123",
+      "prescription_type": "otc",
+      "ingredients": ["Parasetamol", "Fenilefrin hidroklorür"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Grip ve soğuk algınlığı belirtileri.", "dosage": "1 poşet 4-6 saatte bir.", "contraindications": "Hipertansiyon, MAO inhibitörü.", "warnings": "Günde 4 poşeti geçmeyin.", "adverse_effects": "Uykusuzluk, taşikardi.", "license_holder": "Johnson & Johnson" }},
+        "en": { "status": "published", "sections": { "indications": "Cold and flu symptoms.", "dosage": "1 sachet every 4-6 hours.", "contraindications": "Hypertension, MAO inhibitors.", "warnings": "Do not exceed 4 sachets daily.", "adverse_effects": "Insomnia, tachycardia.", "license_holder": "Johnson & Johnson" }}
+      }
+    },
+    {
+      "trade_name": "Dolorex 550 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Sanofi",
+      "barcode": "8699510001017",
+      "license_number": "RUH-2010-0678",
+      "prescription_type": "otc",
+      "ingredients": ["Naproksen sodyum"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Ağrı, adet sancısı, migren.", "dosage": "550 mg, sonra 275 mg 6-8 saatte.", "contraindications": "Aktif ülser.", "warnings": "Yemekle alın.", "adverse_effects": "Mide yanması.", "license_holder": "Sanofi İlaç San. ve Tic. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Pain, dysmenorrhea, migraine.", "dosage": "550 mg then 275 mg every 6-8 hours.", "contraindications": "Active ulcer.", "warnings": "Take with food.", "adverse_effects": "Heartburn.", "license_holder": "Sanofi" }}
+      }
+    },
+    {
+      "trade_name": "Euthyrox 100 mcg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Merck",
+      "barcode": "8699510001018",
+      "license_number": "RUH-2005-0234",
+      "prescription_type": "red",
+      "ingredients": ["Levotiroksin sodyum"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Hipotiroidizm tedavisi.", "dosage": "Bireysel doz ayarı, aç karnına.", "contraindications": "Tirotoksikoz.", "warnings": "Düzenli TSH takibi.", "adverse_effects": "Taşikardi, kilo kaybı (aşırı doz).", "license_holder": "Merck Sharp & Dohme" }},
+        "en": { "status": "published", "sections": { "indications": "Hypothyroidism treatment.", "dosage": "Individual dose adjustment, on empty stomach.", "contraindications": "Thyrotoxicosis.", "warnings": "Regular TSH monitoring.", "adverse_effects": "Tachycardia, weight loss (overdose).", "license_holder": "Merck" }}
+      }
+    },
+    {
+      "trade_name": "Lyrica 75 mg Kapsül",
+      "pharmaceutical_form": "capsule",
+      "manufacturer": "Pfizer",
+      "barcode": "8699510001019",
+      "license_number": "RUH-2012-0456",
+      "prescription_type": "red",
+      "ingredients": ["Pregabalin"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Nöropatik ağrı, epilepsi.", "dosage": "75 mg 2 kez/gün, titre edilir.", "contraindications": "Pregabalin hipersensitivitesi.", "warnings": "Bağımlılık potansiyeli.", "adverse_effects": "Baş dönmesi, ödem.", "license_holder": "Pfizer İlaçları Ltd. Şti." }},
+        "en": { "status": "published", "sections": { "indications": "Neuropathic pain, epilepsy.", "dosage": "75 mg twice daily, titrated.", "contraindications": "Pregabalin hypersensitivity.", "warnings": "Dependence potential.", "adverse_effects": "Dizziness, edema.", "license_holder": "Pfizer" }}
+      }
+    },
+    {
+      "trade_name": "Risperdal 2 mg Film Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Janssen",
+      "barcode": "8699510001020",
+      "license_number": "RUH-2006-0789",
+      "prescription_type": "orange",
+      "ingredients": ["Risperidon"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Şizofreni, bipolar bozukluk.", "dosage": "2-6 mg/gün bölünmüş doz.", "contraindications": "Aşırı duyarlılık.", "warnings": "Metabolik sendrom takibi.", "pregnancy": "Gebelikte doktor kararı.", "adverse_effects": "Ekstrapiramidal belirtiler, kilo artışı.", "license_holder": "Janssen-Cilag" }},
+        "en": { "status": "published", "sections": { "indications": "Schizophrenia, bipolar disorder.", "dosage": "2-6 mg/day in divided doses.", "contraindications": "Hypersensitivity.", "warnings": "Monitor metabolic syndrome.", "pregnancy": "Physician decision in pregnancy.", "adverse_effects": "Extrapyramidal symptoms, weight gain.", "license_holder": "Janssen-Cilag" }}
+      }
+    },
+    {
+      "trade_name": "Depakin 500 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Sanofi",
+      "barcode": "8699510001021",
+      "license_number": "RUH-2004-0567",
+      "prescription_type": "orange",
+      "ingredients": ["Sodyum valproat"],
+      "prospectuses": {
+        "tr": { "status": "published", "sections": { "indications": "Epilepsi, bipolar mani.", "dosage": "500-2000 mg/gün.", "contraindications": "Karaciğer hastalığı, porfiri.", "warnings": "Valproat düzeyi takibi.", "pregnancy": "Gebelikte yüksek risk.", "adverse_effects": "Tremor, saç dökülmesi.", "license_holder": "Sanofi İlaç San. ve Tic. A.Ş." }},
+        "en": { "status": "published", "sections": { "indications": "Epilepsy, bipolar mania.", "dosage": "500-2000 mg/day.", "contraindications": "Liver disease, porphyria.", "warnings": "Monitor valproate levels.", "pregnancy": "High risk in pregnancy.", "adverse_effects": "Tremor, hair loss.", "license_holder": "Sanofi" }}
+      }
     }
   ]
 }

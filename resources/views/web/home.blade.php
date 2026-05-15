@@ -36,7 +36,7 @@
 <section class="max-w-6xl mx-auto px-4 py-10 md:py-14">
     <div class="flex items-center justify-between mb-6">
         <h2 class="page-title">{{ __('messages.recent_drugs') }}</h2>
-        <a href="{{ route('search') }}" class="text-sm font-semibold text-brand">{{ __('nav.search') }} →</a>
+        <a href="{{ route('drugs.index') }}" class="text-sm font-semibold text-brand">{{ __('drugs.all_drugs') }} →</a>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         @forelse($recentDrugs as $drug)

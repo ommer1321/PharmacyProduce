@@ -13,6 +13,7 @@ Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/ara', [SearchController::class, 'index'])->name('search');
 Route::get('/ara/barkod', [SearchController::class, 'barcode'])->name('search.barcode');
 Route::get('/karsilastir', [CompareController::class, 'index'])->name('compare');
+Route::get('/ilaclar', [DrugController::class, 'index'])->name('drugs.index');
 
 Route::get('/ilac/{drug}', [DrugController::class, 'show'])->name('drugs.show');
 Route::get('/ilac/{drug}/prospektus', [DrugController::class, 'prospectus'])->name('drugs.prospectus');

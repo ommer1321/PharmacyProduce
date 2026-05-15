@@ -10,6 +10,44 @@ use Illuminate\Support\Facades\Storage;
 
 class DrugController extends Controller
 {
+    public function index(Request $request)
+    {
+        $query = trim($request->get('q', ''));
+        $prescriptionType = $request->get('prescription_type');
+        $form = $request->get('form');
+        $sort = $request->get('sort', 'name_asc');
+
+        $drugsQuery = Drug::with('ingredients')
+            ->when($query, function ($q) use ($query) {
+                $q->where(function ($inner) use ($query) {
+                    $inner->where('trade_name', 'like', "%{$query}%")
+                        ->orWhere('barcode', 'like', "%{$query}%")
+                        ->orWhere('manufacturer', 'like', "%{$query}%")
+                        ->orWhereHas('ingredients', fn ($iq) => $iq->where('name', 'like', "%{$query}%"));
+                });
+            })
+            ->when($prescriptionType, fn ($q) => $q->where('prescription_type', $prescriptionType))
+            ->when($form, fn ($q) => $q->where('pharmaceutical_form', $form));
+
+        match ($sort) {
+            'name_desc' => $drugsQuery->orderByDesc('trade_name'),
+            'newest' => $drugsQuery->latest(),
+            default => $drugsQuery->orderBy('trade_name'),
+        };
+
+        $drugs = $drugsQuery->paginate(15)->withQueryString();
+        $totalCount = Drug::count();
+
+        return view('web.drugs.index', compact(
+            'drugs',
+            'query',
+            'prescriptionType',
+            'form',
+            'sort',
+            'totalCount'
+        ));
+    }
+
     public function show(Drug $drug)
     {
         $drug->load('ingredients');
