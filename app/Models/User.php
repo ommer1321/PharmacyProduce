@@ -21,7 +21,33 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'role',
     ];
+
+    public function isAdmin(): bool
+    {
+        return $this->role === 'admin';
+    }
+
+    public function favorites()
+    {
+        return $this->belongsToMany(Drug::class, 'favorites')->withTimestamps();
+    }
+
+    public function notes()
+    {
+        return $this->hasMany(UserNote::class);
+    }
+
+    public function searchHistories()
+    {
+        return $this->hasMany(SearchHistory::class);
+    }
+
+    public function medicationReminders()
+    {
+        return $this->hasMany(MedicationReminder::class);
+    }
 
     /**
      * The attributes that should be hidden for serialization.

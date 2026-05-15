@@ -20,9 +20,32 @@ class RedirectIfAuthenticated
         $guards = empty($guards) ? [null] : $guards;
 
         foreach ($guards as $guard) {
-            if (Auth::guard($guard)->check()) {
-                return redirect(RouteServiceProvider::HOME);
+            if (! Auth::guard($guard)->check()) {
+                continue;
             }
+
+            $user = Auth::guard($guard)->user();
+
+            // Admin giriş sayfası: sadece admin ise panele yönlendir
+            if ($request->routeIs('admin.login')) {
+                if ($user->isAdmin()) {
+                    return redirect(RouteServiceProvider::ADMIN_HOME);
+                }
+
+                return $next($request);
+            }
+
+            // Admin alanı: admin değilse giriş sayfasına (döngü yok)
+            if ($request->is('admin', 'admin/*')) {
+                if ($user->isAdmin()) {
+                    return redirect(RouteServiceProvider::ADMIN_HOME);
+                }
+
+                return redirect()->route('admin.login')
+                    ->with('error', __('messages.admin_required'));
+            }
+
+            return redirect(RouteServiceProvider::HOME);
         }
 
         return $next($request);
