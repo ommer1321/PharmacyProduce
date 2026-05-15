@@ -3,67 +3,73 @@
 @section('title', $drug->trade_name . ' — ' . __('drugs.prospectus'))
 
 @section('content')
-<div class="max-w-6xl mx-auto px-4 py-6" x-data="{ tab: 'sections', view: '{{ $viewMode }}' }">
-    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+<div class="max-w-6xl mx-auto px-4 py-6 md:py-10" x-data="{ tab: 'sections' }">
+    <a href="{{ route('drugs.show', $drug) }}" class="inline-flex items-center gap-1 text-sm font-semibold text-brand mb-4">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        {{ $drug->trade_name }}
+    </a>
+
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-6">
         <div>
-            <a href="{{ route('drugs.show', $drug) }}" class="text-sm text-brand hover:underline">← {{ $drug->trade_name }}</a>
-            <h1 class="text-xl font-bold mt-1">{{ __('drugs.prospectus') }}</h1>
+            <h1 class="page-title">{{ __('drugs.prospectus') }}</h1>
             @if($prospectus->published_at)
-                <p class="text-xs text-slate-500">{{ __('drugs.last_updated') }}: {{ $prospectus->published_at->format('d.m.Y') }}</p>
+                <p class="text-sm text-slate-500 mt-1">{{ __('drugs.last_updated') }}: {{ $prospectus->published_at->format('d.m.Y') }}</p>
             @endif
         </div>
-        <div class="flex flex-wrap gap-2">
-            <a href="?view=simple" class="text-sm px-3 py-1 rounded-lg {{ $viewMode === 'simple' ? 'bg-brand text-white' : 'bg-slate-100' }}">{{ __('drugs.simple_view') }}</a>
-            <a href="?view=professional" class="text-sm px-3 py-1 rounded-lg {{ $viewMode === 'professional' ? 'bg-brand text-white' : 'bg-slate-100' }}">{{ __('drugs.professional_view') }}</a>
-            @auth
-                <form method="POST" action="{{ route('account.favorite.toggle', $drug) }}">@csrf
-                    <button class="text-sm border px-3 py-1 rounded-lg">{{ $isFavorite ? '★' : '☆' }}</button>
-                </form>
-            @endauth
+        <div class="flex gap-2 p-1 bg-slate-100 rounded-2xl">
+            <a href="?view=simple" class="flex-1 sm:flex-none text-center px-4 py-2.5 rounded-xl text-sm font-bold {{ $viewMode === 'simple' ? 'bg-white text-brand shadow-sm' : 'text-slate-600' }}">{{ __('drugs.simple_view') }}</a>
+            <a href="?view=professional" class="flex-1 sm:flex-none text-center px-4 py-2.5 rounded-xl text-sm font-bold {{ $viewMode === 'professional' ? 'bg-white text-brand shadow-sm' : 'text-slate-600' }}">{{ __('drugs.professional_view') }}</a>
         </div>
     </div>
 
-    <div class="flex gap-2 mb-4 border-b">
-        <button @click="tab='sections'" :class="tab==='sections' ? 'border-b-2 border-brand text-brand' : 'text-slate-500'" class="px-4 py-2 text-sm font-medium">{{ __('messages.sections_tab') }}</button>
+    <div class="flex gap-2 mb-6">
+        <button @click="tab='sections'" :class="tab==='sections' ? 'bg-brand text-white shadow-md shadow-brand/30' : 'bg-white text-slate-600 border border-slate-200'" class="flex-1 sm:flex-none px-5 py-3 rounded-2xl text-sm font-bold transition">{{ __('messages.sections_tab') }}</button>
         @if($prospectus->pdf_path)
-            <button @click="tab='pdf'" :class="tab==='pdf' ? 'border-b-2 border-brand text-brand' : 'text-slate-500'" class="px-4 py-2 text-sm font-medium">{{ __('messages.pdf_tab') }}</button>
+            <button @click="tab='pdf'" :class="tab==='pdf' ? 'bg-brand text-white shadow-md shadow-brand/30' : 'bg-white text-slate-600 border border-slate-200'" class="flex-1 sm:flex-none px-5 py-3 rounded-2xl text-sm font-bold transition">{{ __('messages.pdf_tab') }}</button>
         @endif
     </div>
 
     <div x-show="tab==='sections'" class="flex flex-col lg:flex-row gap-6">
-        <nav class="lg:w-56 flex-shrink-0">
-            <p class="text-xs font-semibold text-slate-500 uppercase mb-2">{{ __('messages.table_of_contents') }}</p>
-            <ul class="space-y-1 text-sm sticky top-20">
-                @foreach($prospectus->sections as $section)
-                    @if($viewMode === 'simple' && !in_array($section->section_key, ['dosage', 'adverse_effects', 'warnings', 'contraindications']))
-                        @continue
-                    @endif
-                    @if(trim($section->content ?? '') !== '')
-                        <li><a href="#{{ $section->section_key }}" class="text-slate-600 hover:text-brand block py-1">{{ __('sections.' . $section->section_key) }}</a></li>
-                    @endif
-                @endforeach
-            </ul>
+        <nav class="lg:w-64 flex-shrink-0">
+            <div class="card p-4 lg:sticky lg:top-20">
+                <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">{{ __('messages.table_of_contents') }}</p>
+                <ul class="space-y-1 max-h-48 lg:max-h-[70vh] overflow-y-auto">
+                    @foreach($prospectus->sections as $section)
+                        @if($viewMode === 'simple' && !in_array($section->section_key, ['dosage', 'adverse_effects', 'warnings', 'contraindications', 'indications']))
+                            @continue
+                        @endif
+                        @if(trim($section->content ?? '') !== '')
+                            <li>
+                                <a href="#{{ $section->section_key }}" class="block py-2.5 px-3 rounded-xl text-sm font-medium text-slate-600 hover:bg-brand/10 hover:text-brand transition">
+                                    {{ __('sections.' . $section->section_key) }}
+                                </a>
+                            </li>
+                        @endif
+                    @endforeach
+                </ul>
+            </div>
         </nav>
 
-        <article class="flex-1 space-y-8 min-w-0">
+        <article class="flex-1 space-y-4 min-w-0">
             @foreach($prospectus->sections as $section)
                 @if($viewMode === 'simple' && !in_array($section->section_key, ['dosage', 'adverse_effects', 'warnings', 'contraindications', 'indications']))
                     @continue
                 @endif
-                @if(trim($section->content ?? '') === '')
-                    @continue
-                @endif
-                <section id="{{ $section->section_key }}" class="bg-white rounded-xl border border-slate-200 p-6 scroll-mt-24">
-                    <h2 class="text-lg font-bold text-brand mb-3">{{ __('sections.' . $section->section_key) }}</h2>
-                    <div class="prose prose-slate max-w-none text-slate-700 leading-relaxed whitespace-pre-wrap">{{ $section->content }}</div>
+                @if(trim($section->content ?? '') === '') @continue @endif
+                <section id="{{ $section->section_key }}" class="card p-6 scroll-mt-28">
+                    <h2 class="text-lg font-bold text-brand mb-3 flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-lg bg-brand/10 flex items-center justify-center text-sm">§</span>
+                        {{ __('sections.' . $section->section_key) }}
+                    </h2>
+                    <div class="text-slate-700 leading-relaxed whitespace-pre-wrap text-[15px]">{{ $section->content }}</div>
                 </section>
             @endforeach
         </article>
     </div>
 
     @if($prospectus->pdf_path)
-        <div x-show="tab==='pdf'" x-cloak class="bg-white rounded-xl border p-4">
-            <iframe src="{{ route('drugs.pdf', $drug) }}" class="w-full h-[70vh] rounded-lg border"></iframe>
+        <div x-show="tab==='pdf'" x-cloak class="card p-4 overflow-hidden">
+            <iframe src="{{ route('drugs.pdf', $drug) }}" class="w-full h-[65vh] md:h-[75vh] rounded-xl border-0"></iframe>
         </div>
     @endif
 

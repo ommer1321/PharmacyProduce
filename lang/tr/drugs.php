@@ -33,6 +33,9 @@ return [
     'prospectus' => 'Prospektüs',
     'edit_prospectus' => 'Prospektüs Düzenle',
     'locale' => 'Dil',
-    'compare_select' => 'Karşılaştırmak için ilaç seçin',
+    'compare_select' => 'Karşılaştırmak için ilaç seçin (en az 2)',
     'compare_title' => 'İlaç Karşılaştırma',
+    'compare_add' => 'İlaç ekle',
+    'compare_remove' => 'Kaldır',
+    'compare_slot' => 'İlaç',
 ];

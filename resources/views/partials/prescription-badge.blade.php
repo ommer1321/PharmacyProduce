@@ -3,7 +3,7 @@
     $color = $drug->prescriptionColor();
     $short = __('prescription.' . $type . '_short');
 @endphp
-<span class="inline-flex items-center text-xs font-semibold px-2 py-0.5 rounded-full
+<span class="inline-flex items-center text-xs font-bold px-2.5 py-1 rounded-lg flex-shrink-0
     @if($color === 'emerald') bg-emerald-100 text-emerald-800
     @elseif($color === 'red') bg-red-100 text-red-800
     @elseif($color === 'orange') bg-orange-100 text-orange-800

@@ -33,6 +33,9 @@ return [
     'prospectus' => 'Prospectus',
     'edit_prospectus' => 'Edit Prospectus',
     'locale' => 'Language',
-    'compare_select' => 'Select drugs to compare',
+    'compare_select' => 'Select drugs to compare (at least 2)',
     'compare_title' => 'Drug Comparison',
+    'compare_add' => 'Add drug',
+    'compare_remove' => 'Remove',
+    'compare_slot' => 'Drug',
 ];

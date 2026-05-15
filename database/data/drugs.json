@@ -1,0 +1,276 @@
+{
+  "drugs": [
+    {
+      "trade_name": "Parol 500 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Atabay",
+      "barcode": "8699523095126",
+      "license_number": "RUH-2010-0456",
+      "prescription_type": "otc",
+      "ingredients": ["Parasetamol"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "Hafif ve orta şiddette ağrı ve ateşin semptomatik tedavisinde kullanılır.",
+            "dosage": "Yetişkinlerde: 500 mg-1 g, günde 3-4 kez. Maksimum günlük doz 4 g'ı geçmemelidir.",
+            "contraindications": "Parasetamole aşırı duyarlılık, ciddi karaciğer yetmezliği.",
+            "warnings": "Karaciğer hastalığı olanlarda dikkatli kullanılmalıdır. Alkol ile birlikte kullanmayın.",
+            "adverse_effects": "Nadiren deri döküntüsü, ürtiker. Yüksek dozlarda hepatotoksisite riski.",
+            "license_holder": "Atabay İlaç San. ve Tic. A.Ş."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "Symptomatic treatment of mild to moderate pain and fever.",
+            "dosage": "Adults: 500 mg-1 g, 3-4 times daily. Maximum daily dose should not exceed 4 g.",
+            "contraindications": "Hypersensitivity to paracetamol, severe hepatic impairment.",
+            "warnings": "Use with caution in hepatic disease. Do not use with alcohol.",
+            "adverse_effects": "Rare skin rash, urticaria. Hepatotoxicity risk at high doses.",
+            "license_holder": "Atabay Pharmaceutical Co."
+          }
+        }
+      }
+    },
+    {
+      "trade_name": "Augmentin BID 1000 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "GSK",
+      "barcode": "8699501010184",
+      "license_number": "RUH-2008-1123",
+      "prescription_type": "red",
+      "ingredients": ["Amoksisilin", "Klavulanik asit"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "Amoksisiline duyarlı bakterilerin neden olduğu enfeksiyonların tedavisinde.",
+            "dosage": "Yetişkinlerde: 1 tablet (1000 mg) 12 saatte bir.",
+            "contraindications": "Penisilin veya beta-laktam antibiyotiklere karşı alerji.",
+            "warnings": "Penisilin alerjisi öyküsü olanlarda kullanılmamalıdır. İshal gelişirse doktora başvurun.",
+            "interactions": "Probenesid ile birlikte kullanımda dikkat.",
+            "adverse_effects": "İshal, bulantı, deri döküntüsü.",
+            "license_holder": "GlaxoSmithKline İlaçları San. ve Tic. A.Ş."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "Treatment of infections caused by amoxicillin-sensitive bacteria.",
+            "dosage": "Adults: 1 tablet (1000 mg) every 12 hours.",
+            "contraindications": "Allergy to penicillin or beta-lactam antibiotics.",
+            "warnings": "Do not use in patients with penicillin allergy history.",
+            "interactions": "Caution with probenecid.",
+            "adverse_effects": "Diarrhea, nausea, skin rash.",
+            "license_holder": "GlaxoSmithKline"
+          }
+        }
+      }
+    },
+    {
+      "trade_name": "Aspirin 100 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Bayer",
+      "barcode": "8699523010018",
+      "license_number": "RUH-2005-0089",
+      "prescription_type": "otc",
+      "ingredients": ["Asetilsalisilik asit"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "Ağrı, ateş, kardiyovasküler koruma (doktor önerisiyle).",
+            "dosage": "Ağrı/ateş: 500 mg-1 g, gerektiğinde 4-8 saatte bir. Kardiyoproteksiyon: 100 mg/gün.",
+            "contraindications": "Aktif peptik ülser, hemofili, 16 yaş altı viral enfeksiyonlarda.",
+            "warnings": "Kanama riski. Ameliyat öncesi doktora bildirin.",
+            "adverse_effects": "Mide rahatsızlığı, kanama eğilimi.",
+            "license_holder": "Bayer Türk Kimya San. Ltd. Şti."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "Pain, fever, cardiovascular protection (as directed by physician).",
+            "dosage": "Pain/fever: 500 mg-1 g every 4-8 hours as needed. Cardioprotection: 100 mg/day.",
+            "contraindications": "Active peptic ulcer, hemophilia, children under 16 with viral infections.",
+            "warnings": "Bleeding risk. Inform doctor before surgery.",
+            "adverse_effects": "Gastric discomfort, tendency to bleed.",
+            "license_holder": "Bayer Turkey"
+          }
+        }
+      }
+    },
+    {
+      "trade_name": "Concor 5 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Merck",
+      "barcode": "8699504567890",
+      "license_number": "RUH-2012-0789",
+      "prescription_type": "red",
+      "ingredients": ["Bisoprolol fumarat"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "Hipertansiyon, koroner kalp hastalığı, kronik kalp yetmezliği.",
+            "dosage": "Başlangıç: 5 mg günde 1 kez. Gerekirse 10 mg'a çıkarılabilir.",
+            "contraindications": "Akut kalp yetmezliği, bradikardi, AV blok, şok.",
+            "warnings": "Aniden kesilmemelidir. Astım ve diyabet hastalarında dikkat.",
+            "interactions": "Verapamil, diltiazem ile dikkatli kullanım.",
+            "adverse_effects": "Bradikardi, yorgunluk, baş dönmesi.",
+            "license_holder": "Merck Sharp & Dohme İlaçları Ltd. Şti."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "Hypertension, coronary heart disease, chronic heart failure.",
+            "dosage": "Starting dose: 5 mg once daily. May increase to 10 mg if needed.",
+            "contraindications": "Acute heart failure, bradycardia, AV block, shock.",
+            "warnings": "Must not be stopped abruptly. Caution in asthma and diabetes.",
+            "interactions": "Caution with verapamil, diltiazem.",
+            "adverse_effects": "Bradycardia, fatigue, dizziness.",
+            "license_holder": "Merck Sharp & Dohme"
+          }
+        }
+      }
+    },
+    {
+      "trade_name": "Calpol 6 Plus Şurup",
+      "pharmaceutical_form": "syrup",
+      "manufacturer": "GSK",
+      "barcode": "8699501234567",
+      "license_number": "RUH-2015-0234",
+      "prescription_type": "otc",
+      "ingredients": ["Parasetamol"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "6 yaş ve üzeri çocuklarda ağrı ve ateş tedavisi.",
+            "dosage": "Vücut ağırlığına göre: 15 mg/kg, 4-6 saatte bir. Maksimum 60 mg/kg/gün.",
+            "contraindications": "Parasetamole karşı aşırı duyarlılık.",
+            "warnings": "Doz aşımından kaçının. Ölçek kullanın.",
+            "adverse_effects": "Nadiren alerjik reaksiyonlar.",
+            "license_holder": "GlaxoSmithKline İlaçları San. ve Tic. A.Ş."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "Pain and fever treatment in children aged 6 years and above.",
+            "dosage": "By body weight: 15 mg/kg every 4-6 hours. Maximum 60 mg/kg/day.",
+            "contraindications": "Hypersensitivity to paracetamol.",
+            "warnings": "Avoid overdose. Use measuring device.",
+            "adverse_effects": "Rare allergic reactions.",
+            "license_holder": "GlaxoSmithKline"
+          }
+        }
+      }
+    },
+    {
+      "trade_name": "Xanax 0.5 mg Tablet",
+      "pharmaceutical_form": "tablet",
+      "manufacturer": "Pfizer",
+      "barcode": "8699509876543",
+      "license_number": "RUH-2001-0567",
+      "prescription_type": "orange",
+      "ingredients": ["Alprazolam"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "Anksiyete bozuklukları, panik bozukluğu (kısa süreli tedavi).",
+            "dosage": "Başlangıç: 0.25-0.5 mg günde 3 kez. Doktor kontrolünde titrasyon.",
+            "contraindications": "Dar açılı glokom, miyastenia gravis, gebelik.",
+            "warnings": "Bağımlılık riski. Araç kullanırken dikkat. Alkol ile kullanmayın.",
+            "pregnancy": "Gebelikte kullanılmamalıdır.",
+            "adverse_effects": "Sedasyon, baş dönmesi, bağımlılık.",
+            "license_holder": "Pfizer İlaçları Ltd. Şti."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "Anxiety disorders, panic disorder (short-term treatment).",
+            "dosage": "Starting: 0.25-0.5 mg three times daily. Titration under medical supervision.",
+            "contraindications": "Narrow-angle glaucoma, myasthenia gravis, pregnancy.",
+            "warnings": "Risk of dependence. Caution when driving. Do not use with alcohol.",
+            "pregnancy": "Must not be used during pregnancy.",
+            "adverse_effects": "Sedation, dizziness, dependence.",
+            "license_holder": "Pfizer Ltd."
+          }
+        }
+      }
+    },
+    {
+      "trade_name": "Ventolin 100 mcg İnhaler",
+      "pharmaceutical_form": "injection",
+      "manufacturer": "GSK",
+      "barcode": "8699505551234",
+      "license_number": "RUH-2009-0345",
+      "prescription_type": "green",
+      "ingredients": ["Salbutamol"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "Astım ve KOAH'ta bronkospazmın giderilmesi ve önlenmesi.",
+            "dosage": "Akut: 1-2 inhalasyon. Günde 8 inhalasyondan fazla kullanmayın.",
+            "contraindications": "Salbutamole aşırı duyarlılık.",
+            "warnings": "Aşırı kullanım etkinliği azaltır. Düzenli kontroller önemlidir.",
+            "adverse_effects": "Titreme, taşikardi, baş ağrısı.",
+            "license_holder": "GlaxoSmithKline İlaçları San. ve Tic. A.Ş."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "Relief and prevention of bronchospasm in asthma and COPD.",
+            "dosage": "Acute: 1-2 inhalations. Do not exceed 8 inhalations per day.",
+            "contraindications": "Hypersensitivity to salbutamol.",
+            "warnings": "Overuse reduces effectiveness. Regular check-ups are important.",
+            "adverse_effects": "Tremor, tachycardia, headache.",
+            "license_holder": "GlaxoSmithKline"
+          }
+        }
+      }
+    },
+    {
+      "trade_name": "Nexium 40 mg Kapsül",
+      "pharmaceutical_form": "capsule",
+      "manufacturer": "AstraZeneca",
+      "barcode": "8699507778899",
+      "license_number": "RUH-2011-0890",
+      "prescription_type": "red",
+      "ingredients": ["Esomeprazol"],
+      "prospectuses": {
+        "tr": {
+          "status": "published",
+          "sections": {
+            "indications": "Gastroözofageal reflü hastalığı, peptik ülser, H. pylori eradikasyonu (kombine).",
+            "dosage": "GERD: 40 mg günde 1 kez, 4-8 hafta. Ülser: 20-40 mg/gün.",
+            "contraindications": "Esomeprazole aşırı duyarlılık.",
+            "warnings": "Uzun süreli kullanımda B12 ve magnezyum takibi önerilir.",
+            "interactions": "Klopidogrel, ketokonazol ile etkileşim.",
+            "adverse_effects": "Baş ağrısı, karın ağrısı, ishal.",
+            "license_holder": "AstraZeneca İlaç San. ve Tic. Ltd. Şti."
+          }
+        },
+        "en": {
+          "status": "published",
+          "sections": {
+            "indications": "GERD, peptic ulcer, H. pylori eradication (combination therapy).",
+            "dosage": "GERD: 40 mg once daily for 4-8 weeks. Ulcer: 20-40 mg/day.",
+            "contraindications": "Hypersensitivity to esomeprazole.",
+            "warnings": "B12 and magnesium monitoring recommended with long-term use.",
+            "interactions": "Interactions with clopidogrel, ketoconazole.",
+            "adverse_effects": "Headache, abdominal pain, diarrhea.",
+            "license_holder": "AstraZeneca"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -28,15 +28,15 @@ Route::middleware('guest')->group(function () {
 Route::post('/cikis', [AuthController::class, 'logout'])->middleware('auth')->name('logout');
 
 Route::middleware('auth')->prefix('hesabim')->name('account.')->group(function () {
-    Route::get('/favoriler', [AccountController::class,     favorites'])->name('favorites');
+    Route::get('/favoriler', [AccountController::class, 'favorites'])->name('favorites');
     Route::get('/gecmis', [AccountController::class, 'history'])->name('history');
     Route::post('/favori/{drug}', [AccountController::class, 'toggleFavorite'])->name('favorite.toggle');
     Route::post('/not/{drug}', [AccountController::class, 'saveNote'])->name('note.save');
 
+    Route::get('/hatirlaticilar/feed', [ReminderController::class, 'feed'])->name('reminders.feed');
     Route::get('/hatirlaticilar', [ReminderController::class, 'index'])->name('reminders.index');
     Route::post('/hatirlaticilar', [ReminderController::class, 'store'])->name('reminders.store');
     Route::put('/hatirlaticilar/{reminder}', [ReminderController::class, 'update'])->name('reminders.update');
     Route::delete('/hatirlaticilar/{reminder}', [ReminderController::class, 'destroy'])->name('reminders.destroy');
     Route::post('/hatirlaticilar/{reminder}/toggle', [ReminderController::class, 'toggle'])->name('reminders.toggle');
-    Route::get('/hatirlaticilar/feed', [ReminderController::class, 'feed'])->name('reminders.feed');
 });
